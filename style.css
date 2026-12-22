@@ -4,6 +4,10 @@
     box-sizing: border-box;
 }
 
+body {
+    font-family: sans-serif;
+}
+
 .container {
     display: grid;
     grid-template-columns: 1fr 3fr;
@@ -13,15 +17,37 @@
 .header-container {
     background-color: green;
     grid-column: 2 / 3;
-
+    display: grid;
 }
 
 .sidebar-container {
     background-color: rgb(86, 76, 230);
     grid-row: 1 / 4;
     color: white;
-
+    display: grid;
+    font-size: 1.5rem;
+    padding-left: 1em;
 }
+
+#dashboard {
+    font-size: 2rem;
+    align-self: center;
+}
+
+.sidebar-top,
+.sidebar-bottom {
+    display: grid;
+    justify-content: start;
+}
+
+.sidebar-top {
+    align-content: space-around;
+}
+
+.sidebar-bottom {
+    align-content: space-evenly;
+}
+
 
 .main-container {
     background-color: beige;
