@@ -19,9 +19,10 @@ body {
 .header-container {
     background-color: rgb(255, 255, 255);
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     grid-template-rows: 1fr 1fr;
     padding-right: 24px;
+    padding-bottom: 24px;
 }
 
 .search {
@@ -35,23 +36,18 @@ body {
 
 .user-info {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
     align-items: center;
     font-size: 1.2rem;
     font-weight: 600;
-    grid-column: 3;
-}
-
-.user-info div {
-    grid-column: 3;
+    grid-column:  4;
+    padding-left: 16px;
 }
 
 .profile-user {
     display: grid;
-    grid-column: 1 / 3;
-    margin-left: 16px;
-    justify-content: center;
+    grid-column: 1;
     align-items: center;
+    margin-left: 16px;;
 }
 
 .header-buttons {
@@ -60,7 +56,7 @@ body {
     align-items: center;
     grid-template-columns: repeat(3, max-content);
     padding: 16px;
-    grid-column: 3 / 4;
+    grid-column: 4;
 }
 
 .header-buttons button{
