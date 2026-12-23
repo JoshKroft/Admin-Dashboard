@@ -19,7 +19,7 @@ body {
 .header-container {
     background-color: rgb(255, 255, 255);
     display: grid;
-    grid-template-columns: 3fr  1fr;
+    grid-template-columns: repeat(3, 1fr);
     grid-template-rows: 1fr 1fr;
 }
 
@@ -30,7 +30,6 @@ body {
     border-radius: 28px;
     background-color: #cccccc;
     margin: 16px;
-
 }
 
 .user-info {
@@ -38,12 +37,34 @@ body {
     align-items: center;
     font-size: 1.2rem;
     font-weight: 600;
+    grid-column: 3;
 }
 
 .profile-user {
     display: grid;
+    grid-column: 1 / 3;
+    margin-left: 16px;
     justify-content: center;
     align-items: center;
+}
+
+.header-buttons {
+    display: grid;
+    gap: 16px;
+    align-items: center;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 16px;
+    grid-column: 3 / 4;
+}
+
+.header-buttons button{
+    color: white;
+    background-color:dodgerblue;
+    padding: 16px;
+    outline: 0;
+    border: 0;
+    border-radius: 32px;
+    cursor: pointer;
 }
 
 
@@ -53,6 +74,10 @@ input[type="search"]::-webkit-search-decoration,
 input[type="search"]::-webkit-search-cancel-button,
 input[type="search"]::-webkit-search-results-button,
 input[type="search"]::-webkit-search-results-decoration { display: none; }
+
+.searchbar {
+    grid-column: 1 / 3;
+}
 
 .search-input {
     font-size: 16px;
