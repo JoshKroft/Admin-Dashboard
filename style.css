@@ -160,8 +160,13 @@ input[type="search"]::-webkit-search-results-decoration { display: none; }
 
 .card {
     border-radius: var(--border-radius);
-    background-color: green;
+    background-color: white;
+    padding: 32px;
     height: 200px;
+}
+
+.card p {
+    font-size: 0.7rem;
 }
 
 .announcement-card {
