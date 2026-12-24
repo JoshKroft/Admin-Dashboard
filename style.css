@@ -179,3 +179,9 @@ input[type="search"]::-webkit-search-results-decoration { display: none; }
 .trending-container {
     grid-column: 2;
 }
+
+.trending-card {
+    padding: 32px;
+    background-color: white;
+    border-radius: 16px;
+}
