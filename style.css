@@ -175,3 +175,7 @@ input[type="search"]::-webkit-search-results-decoration { display: none; }
     margin-top: 16px;
     margin-bottom: 16px;
 }
+
+.trending-container {
+    grid-column: 2;
+}
