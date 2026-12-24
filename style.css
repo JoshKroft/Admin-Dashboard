@@ -9,6 +9,10 @@ body {
     background-color: rgb(228, 228, 228);
 }
 
+:root {
+    --border-radius: 8px;
+}
+
 .container {
     display: grid;
     grid-template-columns: clamp(200px, 25vw, 260px) minmax(0, 1fr);
@@ -155,6 +159,7 @@ input[type="search"]::-webkit-search-results-decoration { display: none; }
 }
 
 .card {
+    border-radius: var(--border-radius);
     background-color: green;
     height: 200px;
 }
@@ -163,7 +168,7 @@ input[type="search"]::-webkit-search-results-decoration { display: none; }
     padding: 32px;
     margin-top: 10px;
     background-color: white;
-    border-radius: 16px;
+    border-radius: var(--border-radius);
 }
 
 .announcement-card p {
@@ -186,7 +191,7 @@ input[type="search"]::-webkit-search-results-decoration { display: none; }
     gap: 15px;
     padding: 32px;
     background-color: white;
-    border-radius: 16px;
+    border-radius: var(--border-radius);
     font-size: 0.9rem;
 }
 
