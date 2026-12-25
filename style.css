@@ -53,9 +53,10 @@ body {
 
 .profile-user {
     display: grid;
-    grid-column: 1;
+    grid-column: 1 / -1;
+    align-content: center;
     align-items: center;
-    margin-left: 16px;;
+    margin-left: 16px;
 }
 
 .header-buttons {
@@ -78,7 +79,13 @@ body {
     font-size: 1.2rem;
 }
 
+.header-container h4 {
+    font-size: 0.6rem;
+}
 
+.header-container h2 {
+    font-size: 1rem;
+}
 
 /* To remove the X in the search bar */
 input[type="search"]::-webkit-search-decoration,
