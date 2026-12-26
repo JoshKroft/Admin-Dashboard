@@ -122,25 +122,19 @@ input[type="search"]::-webkit-search-results-decoration { display: none; }
     align-self: center;
 }
 
-#home_icon {
-    height: auto;
-    width: 1em;
-    align-self: center;
-}
 
-#home {
-    display: flex; 
-    align-items: center;
-    gap: 0.4em;
+.sidebar-container img {
+    width: 1.2em;
+    height: auto;
+    object-fit: contain;
 }
 
 #dashboard {
-    display: flex;
     font-size: 1.8rem;
-    align-self: center;
     gap: 0.4em;
     margin-bottom: 30px;
 }
+
 #distance {
     margin-bottom: 75px;
 }
@@ -153,6 +147,13 @@ input[type="search"]::-webkit-search-results-decoration { display: none; }
 .sidebar-top div,
 .sidebar-bottom div {
     margin-bottom: 25px;
+}
+
+.sidebar-top > div,
+.sidebar-bottom > div {
+    display: flex;
+    align-items: center;
+    gap: 0.4em;
 }
 
 .sidebar-top {
