@@ -218,7 +218,7 @@ input[type="search"]::-webkit-search-results-decoration { display: none; }
     background-color: white;
     border-left: 4px solid orange;
     padding: 32px;  
-    height: 188px;
+    height: 194px;
 }
 
 .card h4 {
@@ -247,7 +247,7 @@ input[type="search"]::-webkit-search-results-decoration { display: none; }
 }
 
 .trending-container {
-    margin-top: 15px;
+    margin-top: 24px;
 }
 
 .announcement-trending-container {
@@ -263,6 +263,7 @@ input[type="search"]::-webkit-search-results-decoration { display: none; }
     background-color: white;
     border-radius: var(--border-radius);
     font-size: 0.9rem;
+    margin-top: 10px;
 }
 
 .trending-card p {
