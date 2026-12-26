@@ -54,15 +54,21 @@ body {
     font-size: 1.2rem;
     font-weight: 600;
     grid-column:  4;
-    padding-left: 16px;
+    padding-left: 32px;
+    margin-left: 3.5em;
 }
 
 .profile-user {
-    display: grid;
-    grid-column: 1 / -1;
-    align-content: center;
+    display: flex;
     align-items: center;
+    gap: 16px;
+    grid-column: 1 / -1;
     margin-left: 16px;
+}
+
+.profile-user-info {
+    display: grid;
+    gap: 4px;
 }
 
 .header-buttons {
@@ -75,14 +81,15 @@ body {
 }
 
 .header-buttons button{
-    color: white;
-    background-color:dodgerblue;
+    color: black;
+    background-color:orange;
     padding: 10px 32px;
     outline: 0;
     border: 0;
     border-radius: 32px;
     cursor: pointer;
     font-size: 1.2rem;
+    font-weight: 600;
 }
 
 .header-container h4 {
@@ -254,4 +261,13 @@ input[type="search"]::-webkit-search-results-decoration { display: none; }
 
 .trending-card p {
     font-size: 0.8rem;
+}
+
+.pfp {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+    margin-left: 16px;
 }
