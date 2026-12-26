@@ -218,7 +218,7 @@ input[type="search"]::-webkit-search-results-decoration { display: none; }
     background-color: white;
     border-left: 4px solid orange;
     padding: 32px;  
-    height: 200px;
+    height: 188px;
 }
 
 .card h4 {
@@ -244,6 +244,10 @@ input[type="search"]::-webkit-search-results-decoration { display: none; }
 .announcement-card hr {
     margin-top: 16px;
     margin-bottom: 16px;
+}
+
+.trending-container {
+    margin-top: 15px;
 }
 
 .announcement-trending-container {
