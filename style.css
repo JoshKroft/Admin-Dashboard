@@ -11,6 +11,7 @@ body {
 
 :root {
     --border-radius: 8px;
+    --box-shadow: 0.2em 0.5em 0.5em -0.5em rgba(0, 0, 0, 0.2);
 }
 
 .container {
@@ -217,8 +218,9 @@ input[type="search"]::-webkit-search-results-decoration { display: none; }
     border-radius: var(--border-radius);
     background-color: white;
     border-left: 4px solid orange;
-    padding: 32px;  
-    height: 194px;
+    padding: 32px;
+    box-shadow: var(--box-shadow);  
+    height: 200px;
 }
 
 .card h4 {
@@ -234,6 +236,7 @@ input[type="search"]::-webkit-search-results-decoration { display: none; }
     margin-top: 10px;
     background-color: white;
     border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
 }
 
 .announcement-card p {
@@ -261,6 +264,7 @@ input[type="search"]::-webkit-search-results-decoration { display: none; }
     padding: 32px;
     background-color: white;
     border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
     font-size: 0.9rem;
     margin-top: 10px;
 }
@@ -291,8 +295,8 @@ input[type="search"]::-webkit-search-results-decoration { display: none; }
 }
 
 .trending-pfp {
-    width: 50px;
-    height: 50px;
+    width: 42px;
+    height: 42px;
     border-radius: 50%;
     margin-top: 12px;
 }
