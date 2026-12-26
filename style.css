@@ -297,10 +297,7 @@ input[type="search"]::-webkit-search-results-decoration { display: none; }
     margin-top: 12px;
 }
 
-.trending-card .profile1,
-.profile2,
-.profile3,
-.profile4 {
+.trending-profile {
     display: flex;
     align-items: center;
     gap: 12px;
