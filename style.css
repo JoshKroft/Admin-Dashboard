@@ -24,7 +24,7 @@ body {
     background-color: rgb(255, 255, 255);
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    grid-template-rows: 1fr 1fr;
+    grid-template-rows: repeat(2, 1fr);
     padding-right: 24px;
     padding-bottom: 24px;
     box-shadow: 0 0.5em 0.3em -0.3em rgba(0, 0, 0, 0.5); 
@@ -212,6 +212,8 @@ input[type="search"]::-webkit-search-results-decoration { display: none; }
 }
 
 .card {
+    display: flex;
+    flex-direction: column;
     border-radius: var(--border-radius);
     background-color: white;
     border-left: 4px solid orange;
@@ -270,4 +272,16 @@ input[type="search"]::-webkit-search-results-decoration { display: none; }
     object-fit: cover;
     object-position: center;
     margin-left: 16px;
+}
+
+.card-icons {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: auto;
+    width: auto;
+    gap: 10px;
+}
+
+.card-icons img {
+    width: 1.5em;
 }
