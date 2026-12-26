@@ -113,11 +113,32 @@ input[type="search"]::-webkit-search-results-decoration { display: none; }
     color: black;
     display: grid;
     font-size: 1.5rem;
+    font-weight: 600;
+}
+
+#lambda {
+    height: auto;
+    width: 1.2em;
+    align-self: center;
+}
+
+#home_icon {
+    height: auto;
+    width: 1em;
+    align-self: center;
+}
+
+#home {
+    display: flex; 
+    align-items: center;
+    gap: 0.4em;
 }
 
 #dashboard {
-    font-size: 2rem;
+    display: flex;
+    font-size: 1.8rem;
     align-self: center;
+    gap: 0.4em;
     margin-bottom: 30px;
 }
 #distance {
